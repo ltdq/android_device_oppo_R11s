@@ -1,0 +1,13 @@
+# Audio - TFA9890
+vendor/firmware/tfa98xx.cnt
+
+# Graphics - signed A512 image
+vendor/firmware/a512_zap.b01
+vendor/firmware/a512_zap.elf
+vendor/firmware/a512_zap.mdt
+
+# Touch - Synaptics
+vendor/firmware/tp/17011/17011_FW_S3508_SYNAPTICS.img
+vendor/firmware/tp/17011/17011_Limit_data.img
+vendor/firmware/tp/17021/17021_FW_S3508_SYNAPTICS.img
+vendor/firmware/tp/17021/17021_Limit_data.img
