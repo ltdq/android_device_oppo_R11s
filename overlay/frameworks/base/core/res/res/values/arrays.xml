@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- SOFEG01 lux thresholds and backlight levels on the Android 0..255 scale. -->
+    <integer-array name="config_autoBrightnessLevels">
+        <item>5</item>
+        <item>10</item>
+        <item>20</item>
+        <item>360</item>
+        <item>1200</item>
+        <item>2250</item>
+        <item>4600</item>
+        <item>10000</item>
+    </integer-array>
+
+    <integer-array name="config_autoBrightnessLcdBacklightValues">
+        <item>3</item>
+        <item>11</item>
+        <item>17</item>
+        <item>33</item>
+        <item>54</item>
+        <item>85</item>
+        <item>137</item>
+        <item>173</item>
+        <item>255</item>
+    </integer-array>
+</resources>
