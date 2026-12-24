@@ -185,3 +185,6 @@ vendor/lib/libchromatix_s5k2t7sm_preview_zoom_cpp.so
 vendor/lib/libchromatix_s5k2t7sm_snapshot.so
 vendor/lib/libchromatix_s5k2t7sm_snapshot_wchat.so
 vendor/lib/libchromatix_s5k2t7sm_snapshot_zoom_cpp.so
+# Sensor calibration
+vendor/etc/sensors/sensor_def_17011.conf
+vendor/etc/sensors/sensor_def_17021.conf
