@@ -188,3 +188,6 @@ vendor/lib/libchromatix_s5k2t7sm_snapshot_zoom_cpp.so
 # Sensor calibration
 vendor/etc/sensors/sensor_def_17011.conf
 vendor/etc/sensors/sensor_def_17021.conf
+# Wi-Fi board data
+vendor/etc/wifi/bdwlan_17011.bin
+vendor/etc/wifi/bdwlan_17021.bin
