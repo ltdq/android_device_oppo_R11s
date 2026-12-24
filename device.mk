@@ -9,3 +9,5 @@ $(call inherit-product-if-exists, vendor/oppo/R11s/R11s-vendor.mk)
 # Both R11s projects use the OLED high brightness mode.
 $(call soong_config_set_bool,livedisplay_sysfs,enable_se,true)
 PRODUCT_PACKAGES += vendor.lineage.livedisplay-service.sysfs
+
+DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
