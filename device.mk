@@ -10,4 +10,6 @@ $(call inherit-product-if-exists, vendor/oppo/R11s/R11s-vendor.mk)
 $(call soong_config_set_bool,livedisplay_sysfs,enable_se,true)
 PRODUCT_PACKAGES += vendor.lineage.livedisplay-service.sysfs
 
+# Overlays
 DEVICE_PACKAGE_OVERLAYS += $(DEVICE_PATH)/overlay
+PRODUCT_PACKAGES += FrameworkResOverlay17021

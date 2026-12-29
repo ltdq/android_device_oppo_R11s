@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lineageos.frameworkresoverlay.oppo.p17021">
+    <overlay
+        android:targetPackage="android"
+        android:requiredSystemPropertyName="ro.boot.product.vendor.sku"
+        android:requiredSystemPropertyValue="17021"
+        android:isStatic="true"
+        android:priority="2" />
+</manifest>
